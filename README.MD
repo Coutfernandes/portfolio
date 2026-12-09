@@ -38,7 +38,7 @@ Boas Práticas de Código: Estrutura de arquivos e organização de código limp
 
 
 
-🚀 Funcionalidades e Destaques
+Funcionalidades e Destaques
 
 Navegação Fixa e Suave: A barra de navegação (navbar) é fixa no topo e oferece rolagem suave (scroll-behavior: smooth) para as seções.
 
